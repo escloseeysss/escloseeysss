@@ -2,6 +2,12 @@
 
 I work on infrastructure automation, Kubernetes, observability and database recovery. My projects turn failure scenarios into repeatable tests, from a stale binary behind a green health check to a gap in a backup chain.
 
+## [Kube After Dark](https://github.com/escloseeysss/kube-after-dark)
+
+**02:17 UTC. All pods are ready. Every checkout returns 503.** I built six Kubernetes incidents in three pairs. Solve the first night, then come back to the same alert with a different cause.
+
+[**Play in your browser →**](https://escloseeysss.github.io/kube-after-dark/) · [Играть на русском](https://escloseeysss.github.io/kube-after-dark/?lang=ru) · [View source](https://github.com/escloseeysss/kube-after-dark)
+
 ## Projects
 
 | Project | Question it answers | CI |
