@@ -4,9 +4,11 @@ I work on infrastructure automation, Kubernetes, observability and database reco
 
 ## [Kube After Dark](https://github.com/escloseeysss/kube-after-dark)
 
-**02:17 UTC. All pods are ready. Every checkout returns 503.** I built six Kubernetes incidents in three pairs. Solve the first night, then come back to the same alert with a different cause.
+**02:17 UTC. All pods are Ready. Every checkout returns 503. What would you check first?**
 
-[**Play in your browser →**](https://escloseeysss.github.io/kube-after-dark/) · [Играть на русском](https://escloseeysss.github.io/kube-after-dark/?lang=ru) · [View source](https://github.com/escloseeysss/kube-after-dark)
+I built a browser game with **20 Kubernetes incidents in 10 pairs**. On the second night the same alert fires for a different reason. Trace the failure with kubectl and PromQL, fix the release and verify that customers can place orders again.
+
+[**Play Night 1 →**](https://escloseeysss.github.io/kube-after-dark/#checkout-1) · [Daily Challenge](https://escloseeysss.github.io/kube-after-dark/daily/) · [15-minute interview](https://escloseeysss.github.io/kube-after-dark/interview/) · [Play in Russian](https://escloseeysss.github.io/kube-after-dark/?lang=ru#checkout-1) · [Source](https://github.com/escloseeysss/kube-after-dark)
 
 ## Projects
 
