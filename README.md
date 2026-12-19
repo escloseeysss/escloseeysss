@@ -1,11 +1,13 @@
 ![DevOps Engineer · Kubernetes, CI/CD and database recovery](assets/cover.svg)
 
-I work on Kubernetes deployments, CI/CD pipelines and SQL Server recovery. I like to take a failure that’s hard to debug during an incident and turn it into a small test I can run before a release.
+I work on infrastructure automation, Kubernetes, observability and database recovery. My projects turn failure scenarios into repeatable tests, from a stale binary behind a green health check to a gap in a backup chain.
 
 ## Projects
 
 | Project | Question it answers | CI |
 | :--- | :--- | :--- |
+| [**SLO Lab**](https://github.com/escloseeysss/slo-lab) <br> Prometheus · Grafana | Can I detect a checkout outage while the health check stays green? | [![SLO Lab CI](https://github.com/escloseeysss/slo-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/escloseeysss/slo-lab/actions/workflows/ci.yml) |
+| [**Fleet Rollout**](https://github.com/escloseeysss/fleet-rollout) <br> Ansible · systemd | What rolls back when one host serves the wrong version during a rolling update? | [![Fleet Rollout CI](https://github.com/escloseeysss/fleet-rollout/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/escloseeysss/fleet-rollout/actions/workflows/ci.yml) |
 | [**Subnet Ledger**](https://github.com/escloseeysss/subnet-ledger) <br> Terraform · OpenTofu | Can I add a zone without changing the CIDRs of existing subnets? | [![Subnet Ledger CI](https://github.com/escloseeysss/subnet-ledger/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/escloseeysss/subnet-ledger/actions/workflows/ci.yml) |
 | [**Rollout Kit**](https://github.com/escloseeysss/rollout-kit) <br> Kubernetes · Helm | Will the disruption budget still allow a node drain when the autoscaler scales down? | [![Rollout Kit CI](https://github.com/escloseeysss/rollout-kit/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/escloseeysss/rollout-kit/actions/workflows/test.yml) |
 | [**Probegrid**](https://github.com/escloseeysss/probegrid) <br> Go · HTTP | Is the service ready, and does the metrics endpoint still reject anonymous requests? | [![Probegrid CI](https://github.com/escloseeysss/probegrid/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/escloseeysss/probegrid/actions/workflows/ci.yml) |
